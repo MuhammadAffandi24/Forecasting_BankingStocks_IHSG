@@ -20,7 +20,7 @@ The two notebooks run the same pipeline. The only difference is the `SAME_SPACE`
 |---|---|
 | Tuning (10-fold walk-forward) | 5 January 2015 to 1 October 2024 |
 | Early stopping for the final models | 2 October to 31 December 2024 |
-| Holdout (used once) | 1 January 2025 to 23 October 2026 |
+| Holdout (not used for tuning or early stopping) | 1 January 2025 to 23 October 2026 |
 
 ## How to run
 
